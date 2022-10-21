@@ -18,7 +18,9 @@
 -   "cfdisk" for partition changes
 -   Partitions:\
     ![image](https://user-images.githubusercontent.com/70958837/197111292-c2828bd6-7739-4e68-8df8-f6717ee228bc.png)
+-   Set $LFS
 
+-   echo "export LFS=/mnt/lfs" >> ~/.bashrc + source ~/.bashrc
 
 -   mkfs.ext2 /dev/sdb2 -L LFSBOOT
 

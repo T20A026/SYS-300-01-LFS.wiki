@@ -1,7 +1,9 @@
+# LFS Notes
+# System Options
 
--   VMWare Workstation 16
+##  VMWare Workstation 16
 
--   Linux Mint 21 Cinnamon
+##  Linux Mint 21 Cinnamon
 
 -   6 Cores
 

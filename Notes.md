@@ -16,7 +16,7 @@
 ## Commands for Disk Partitioning
 
 -   "cfdisk" for partition changes
--   Partitions:
+-   Partitions:\
     ![image](https://user-images.githubusercontent.com/70958837/197111292-c2828bd6-7739-4e68-8df8-f6717ee228bc.png)
 
 

@@ -1,9 +1,9 @@
 # LFS Notes
-# System Options
+## System Options
 
-##  VMWare Workstation 16
+- VMWare Workstation 16
 
-##  Linux Mint 21 Cinnamon
+- Linux Mint 21 Cinnamon
 
 -   6 Cores
 
@@ -12,6 +12,8 @@
 -   1 30GB Disk (HOST)
 
 -   1 20GB Disk(Target)
+
+## Commands for Disk Partitioning
 
 -   /etc/fstab for Automount
 
